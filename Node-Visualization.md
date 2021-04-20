@@ -2,3 +2,4 @@
 - [Canvas: dynamic redraw of graph on node click](https://github.com/CentrifugeTech/BlueWave/issues/13)
 - [Canvas: reposition nodes in circular path on click #14](https://github.com/CentrifugeTech/BlueWave/issues/14)
 - [Canvas: reposition selected node #15](https://github.com/CentrifugeTech/BlueWave/issues/15)
+- [Canvas: display selected node's relationships #16](https://github.com/CentrifugeTech/BlueWave/issues/16)
