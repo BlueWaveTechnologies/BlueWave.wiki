@@ -7,7 +7,7 @@
 - Bar chart features
 - Line graph features
 - Pie chart features
-- Node visualization
+- [Node visualization](https://github.com/CentrifugeTech/BlueWave/wiki/Node-Visualization)
 - Admin - user management
 - Dashboard/Home features
 - In-app alert features
