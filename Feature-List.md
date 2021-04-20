@@ -1,6 +1,6 @@
 - SQL query features
 - CSV ingest features
-- Table view features
+- [Table view features](https://github.com/CentrifugeTech/BlueWave/wiki/Canvas----Table-Features)
 - Data source
 - Template - s.c. 
 - Canvas interactions
