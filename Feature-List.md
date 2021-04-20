@@ -1,0 +1,14 @@
+- SQL query features
+- CSV ingest features
+- Table view features
+- Data source
+- Template - s.c. 
+- Canvas interactions
+- Bar chart features
+- Line graph features
+- Pie chart features
+- Admin - user management
+- Dashboard/Home features
+- In-app alert features
+- External notification features
+- Support requests
