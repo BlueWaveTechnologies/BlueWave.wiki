@@ -1,0 +1,1 @@
+* [Open "Query" prompt when user clicks on (+)](https://github.com/CentrifugeTech/BlueWave/issues/11)
