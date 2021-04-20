@@ -11,7 +11,7 @@
 - Template - s.c. 
 - Bar chart features
 - Line graph features
-- Pie chart features
+- [Pie charts](https://github.com/CentrifugeTech/BlueWave/wiki/Pie-charts}
 - [Node visualization](https://github.com/CentrifugeTech/BlueWave/wiki/Node-Visualization)
 - Admin - user management
 - Dashboard/Home features
