@@ -1,1 +1,2 @@
-- - [Canvas: When component is actively selected, the keyboard "delete" key will delete the component #6](https://github.com/CentrifugeTech/BlueWave/issues/6)
+- [Canvas: When component is actively selected, the keyboard "delete" key will delete the component #6](https://github.com/CentrifugeTech/BlueWave/issues/6)
+- [Replace "+" Icon with Cloud Icon](https://github.com/CentrifugeTech/BlueWave/issues/12)
