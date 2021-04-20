@@ -9,5 +9,6 @@
    * Resolve any conflicts with Master
  * Request code review
 
+Once the code is reviewed, an admin will merge the code into master and close out the relevant tickets
 
 
