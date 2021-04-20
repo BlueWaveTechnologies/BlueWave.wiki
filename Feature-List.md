@@ -3,7 +3,7 @@
 - [Table view features](https://github.com/CentrifugeTech/BlueWave/wiki/Canvas----Table-Features)
 - Data source
 - Template - s.c. 
-- Canvas interactions
+- [Canvas Interactions](https://github.com/CentrifugeTech/BlueWave/wiki/Canvas-Interactions)
 - Bar chart features
 - Line graph features
 - Pie chart features
