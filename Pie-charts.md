@@ -1,0 +1,1 @@
+- [ChartEditor - Pie Chart Enhancements #19](https://github.com/CentrifugeTech/BlueWave/issues/19)
