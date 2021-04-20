@@ -1,0 +1,1 @@
+* [NodeView Enhancements #1](https://github.com/CentrifugeTech/BlueWave/issues/1)
