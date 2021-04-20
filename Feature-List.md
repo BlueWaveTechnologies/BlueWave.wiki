@@ -7,8 +7,10 @@
 - Bar chart features
 - Line graph features
 - Pie chart features
+- Node visualization
 - Admin - user management
 - Dashboard/Home features
 - In-app alert features
+- Watchlist
 - External notification features
 - Support requests
