@@ -1,3 +1,4 @@
+---- Current Focus -----
 - SQL query features
 - [Table view features](https://github.com/CentrifugeTech/BlueWave/wiki/Canvas----Table-Features)
 - [Canvas Interactions](https://github.com/CentrifugeTech/BlueWave/wiki/Canvas-Interactions)
