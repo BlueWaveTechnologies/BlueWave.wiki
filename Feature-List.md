@@ -1,7 +1,7 @@
 - SQL query features
 - CSV ingest features
 - [Table view features](https://github.com/CentrifugeTech/BlueWave/wiki/Canvas----Table-Features)
-- Data source
+- [Data Sources](https://github.com/CentrifugeTech/BlueWave/wiki/Data-source)
 - Template - s.c. 
 - [Canvas Interactions](https://github.com/CentrifugeTech/BlueWave/wiki/Canvas-Interactions)
 - Bar chart features
