@@ -1,0 +1,1 @@
+-[When user clicks on (i) option show information panel of dataset](https://github.com/CentrifugeTech/BlueWave/issues/10)
