@@ -3,3 +3,4 @@
 - [Canvas: reposition nodes in circular path on click #14](https://github.com/CentrifugeTech/BlueWave/issues/14)
 - [Canvas: reposition selected node #15](https://github.com/CentrifugeTech/BlueWave/issues/15)
 - [Canvas: display selected node's relationships #16](https://github.com/CentrifugeTech/BlueWave/issues/16)
+- [Canvas: Update Node Titles After Editing Title in the ChartEditor #21](https://github.com/CentrifugeTech/BlueWave/issues/21)
