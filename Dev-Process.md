@@ -6,6 +6,7 @@
    * For **Issue #18** create a branch called **"feat/18"** (all lower case)
  * Implement new feature or fix bug described in the ticket
  * Create a pull request (PR)
+   * Resolve any conflicts with Master
  * Request code review
 
 
