@@ -1,3 +1,4 @@
 - [NodeView Enhancements #1](https://github.com/CentrifugeTech/BlueWave/issues/1)
 - [Canvas: dynamic redraw of graph on node click](https://github.com/CentrifugeTech/BlueWave/issues/13)
 - [Canvas: reposition nodes in circular path on click #14](https://github.com/CentrifugeTech/BlueWave/issues/14)
+- [Canvas: reposition selected node #15](https://github.com/CentrifugeTech/BlueWave/issues/15)
