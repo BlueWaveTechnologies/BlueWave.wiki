@@ -5,10 +5,13 @@
 
 
 ------ Future Phase -------
+- Visualization Components
+-- Sankey
 - [Node visualization](https://github.com/CentrifugeTech/BlueWave/wiki/Node-Visualization)
 - CSV ingest features
 - [Data Sources](https://github.com/CentrifugeTech/BlueWave/wiki/Data-source)
-- Template - s.c. 
+- Templates
+-- Template - s.c. 
 - Bar chart features
 - Line graph features
 - [Pie charts](https://github.com/CentrifugeTech/BlueWave/wiki/Pie-charts)
