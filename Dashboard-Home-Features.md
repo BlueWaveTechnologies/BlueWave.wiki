@@ -1,0 +1,1 @@
+ - Create left nav on homepage to help with early-stage file organization #26
