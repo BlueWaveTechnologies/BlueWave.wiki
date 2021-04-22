@@ -7,6 +7,7 @@
 **Desired User Flow:**
 1. User signs into the site.
 1. `Pre-populated Dashboard Gallery`:  User encounters pre-existing supply chain dashboards, selects one.
-1. User is presented with a finished dashboard.  Clicking on a component allows the ability to drill-down (optional) into that component for further component-specific filtering, or, clicking into canvas-view to explore what elements feed into the view.  Allow both.
-1. User can click on a part of the sankey visualization in the event that it is regularly updated data.  User has the option to insert limits in which an alert will be triggered.  The alert can then be saved to a watchlist table, accessible from the home view or the related visualization.
-1. 
+1. `Component Drill-down or Canvas View`User is presented with a finished dashboard.  Clicking on a component allows the ability to drill-down (optional) into that component for further component-specific filtering, or, clicking into canvas-view to explore what elements feed into the view.  Allow both.
+1. `Alert Creation`: User can click on a part of the sankey visualization in the event that it is regularly updated data.  User has the option to insert limits in which an alert will be triggered.  The alert can then be saved to a watchlist table, accessible from the home view or the related visualization.
+1. `New Canvas Creation`: From the homepage, a user can create a new canvas.  In this process the user can:
+* Add a data source via SQL query
