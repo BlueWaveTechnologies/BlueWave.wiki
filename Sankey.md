@@ -1,0 +1,1 @@
+- [Canvas: Add Sankey Chart Type #23](https://github.com/CentrifugeTech/BlueWave/issues/23)
