@@ -9,12 +9,12 @@
 - External notification features
 
 **Templates**
--- Template - s.c. 
+- Template - s.c. (supply)
 
 **Visualization Components**
 - [Table view features](https://github.com/CentrifugeTech/BlueWave/wiki/Canvas----Table-Features)
 - [Canvas Interactions](https://github.com/CentrifugeTech/BlueWave/wiki/Canvas-Interactions)
--- Sankey
+- Sankey
 - [Node visualization](https://github.com/CentrifugeTech/BlueWave/wiki/Node-Visualization)
 - [Data Sources](https://github.com/CentrifugeTech/BlueWave/wiki/Data-source)
 - Bar chart features
