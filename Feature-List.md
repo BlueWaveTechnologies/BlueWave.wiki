@@ -1,24 +1,27 @@
----- Current Focus -----
-- [SQL query features](https://github.com/CentrifugeTech/BlueWave/wiki/SQL-query-features)
-- [Table view features](https://github.com/CentrifugeTech/BlueWave/wiki/Canvas----Table-Features)
-- [Canvas Interactions](https://github.com/CentrifugeTech/BlueWave/wiki/Canvas-Interactions)
-
-
------- Future Phase -------
-- Visualization Components
--- Sankey
-- [Node visualization](https://github.com/CentrifugeTech/BlueWave/wiki/Node-Visualization)
+**Data Pipeline**
 - CSV ingest features
-- [Data Sources](https://github.com/CentrifugeTech/BlueWave/wiki/Data-source)
-- Templates
--- Template - s.c. 
-- Bar chart features
-- Line graph features
-- [Pie charts](https://github.com/CentrifugeTech/BlueWave/wiki/Pie-charts)
-- [Node visualization](https://github.com/CentrifugeTech/BlueWave/wiki/Node-Visualization)
-- Admin - user management
+- [SQL query features](https://github.com/CentrifugeTech/BlueWave/wiki/SQL-query-features)
+
+**Dashboards and Alerting**
 - Dashboard/Home features
 - In-app alert features
 - Watchlist
 - External notification features
+
+**Templates**
+-- Template - s.c. 
+
+**Visualization Components**
+- [Table view features](https://github.com/CentrifugeTech/BlueWave/wiki/Canvas----Table-Features)
+- [Canvas Interactions](https://github.com/CentrifugeTech/BlueWave/wiki/Canvas-Interactions)
+-- Sankey
+- [Node visualization](https://github.com/CentrifugeTech/BlueWave/wiki/Node-Visualization)
+- [Data Sources](https://github.com/CentrifugeTech/BlueWave/wiki/Data-source)
+- Bar chart features
+- Line graph features
+- [Pie charts](https://github.com/CentrifugeTech/BlueWave/wiki/Pie-charts)
+- [Node visualization](https://github.com/CentrifugeTech/BlueWave/wiki/Node-Visualization)
+
+**Admin**
+- User management
 - Support requests
