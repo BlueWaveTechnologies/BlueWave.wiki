@@ -4,6 +4,6 @@
 * Rules/Alerts
 
 **Desired User Flow:**
-1. * User signs into the site
-1. * User 
+1. User signs into the site
+1. User 
 1. * Rules/Alerts
