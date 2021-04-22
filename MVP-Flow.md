@@ -2,6 +2,7 @@
 * Dashboard creator
 * s.c.template
 * Rules/Alerts
+.
 
 **Priority**
 * Priority is the Dashboard creator (aka Canvas). The goal is to replace all the canned/pre-built dashboards so that they are driven by the canvas. 
@@ -9,6 +10,7 @@
 * `Jordan`: Canvas
 * `John`: Nodes
 * `Peter`: s.c. and overall
+.
 
 **Desired User Flow:**
 1. User signs into the site.
