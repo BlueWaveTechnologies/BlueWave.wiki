@@ -3,7 +3,7 @@
 - [SQL query features](https://github.com/CentrifugeTech/BlueWave/wiki/SQL-query-features)
 
 **Dashboards and Alerting**
-- Dashboard/Home features
+- [Dashboard/Home features](https://github.com/CentrifugeTech/BlueWave/wiki/Dashboard-Home-Features)
 - In-app alert features
 - Watchlist
 - External notification features
