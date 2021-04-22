@@ -1,1 +1,1 @@
- - Create left nav on homepage to help with early-stage file organization #26
+ - [Create left nav on homepage to help with early-stage file organization #26](https://github.com/CentrifugeTech/BlueWave/issues/26)
