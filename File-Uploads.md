@@ -1,1 +1,1 @@
-- [CSV + JSON Web Upload Feature #22](CSV + JSON Web Upload Feature #22)
+- [CSV + JSON Web Upload Feature #22](https://github.com/CentrifugeTech/BlueWave/issues/22)
