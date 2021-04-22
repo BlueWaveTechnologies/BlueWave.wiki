@@ -1,5 +1,5 @@
 **Data Pipeline**
-- CSV ingest features
+- [CSV ingest features](https://github.com/CentrifugeTech/BlueWave/wiki/File-Uploads)
 - [SQL query features](https://github.com/CentrifugeTech/BlueWave/wiki/SQL-query-features)
 
 **Dashboards and Alerting**
