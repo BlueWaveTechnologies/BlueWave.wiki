@@ -1,2 +1,3 @@
 - [Canvas: When component is actively selected, the keyboard "delete" key will delete the component #6](https://github.com/CentrifugeTech/BlueWave/issues/6)
 - [Replace "+" Icon with Cloud Icon](https://github.com/CentrifugeTech/BlueWave/issues/12)
+- [Canvas: Ability for a user to zoom out on a canvas (reducing size of objects) #34](https://github.com/CentrifugeTech/BlueWave/issues/34)
