@@ -13,6 +13,6 @@ RETURN
     n.state as state,
     sum(toFloat(n.total_beds_7_day_sum)) as beds,
     count(n.collection_week+n.state) as group_by
-order by beds desc;```
+order by beds desc;
 And here's what it should look like as a visualization.
 ![Imgur](https://i.imgur.com/vZvkQf9.png)
