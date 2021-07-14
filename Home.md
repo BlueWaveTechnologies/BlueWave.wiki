@@ -7,4 +7,5 @@ Welcome to the BlueWave wiki!
 
 
 ## Neo4J
-- [Install and Configuration](https://github.com/CentrifugeTech/BlueWave/wiki/Neo4J-Install)
+- [Ubuntu](https://github.com/CentrifugeTech/BlueWave/wiki/Neo4J-Ubuntu)
+- [Windows](https://github.com/CentrifugeTech/BlueWave/wiki/Neo4J-Windows)
