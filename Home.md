@@ -6,5 +6,5 @@ Welcome to the BlueWave wiki!
 - [MVP](https://github.com/CentrifugeTech/BlueWave/wiki/MVP-Flow)
 
 
-## General Information
-- [Neo4J](https://github.com/CentrifugeTech/BlueWave/wiki/Neo4J)
+## Neo4J
+- [Install and Configuration](https://github.com/CentrifugeTech/BlueWave/wiki/Neo4J-Install)
