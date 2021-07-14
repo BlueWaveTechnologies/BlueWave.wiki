@@ -12,4 +12,4 @@ Welcome to the BlueWave wiki!
 
 ## Data Sources
 - [COVID Data from JHU](Data-~--COVID-Data-from-JHU)
-- [Database of Medical Device Manufacturers Registered with FDA](Data-~--FDA-~-Medical Device Manufacturers)
+- [Medical Device Manufacturers from FDA](Data-~--COVID-Data-from-JHU)
