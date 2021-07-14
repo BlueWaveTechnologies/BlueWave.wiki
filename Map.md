@@ -15,4 +15,4 @@ RETURN
     count(n.collection_week+n.state) as group_by
 order by beds desc;```
 And here's what it should look like as a visualization.
-![](https://i.imgur.com/vZvkQf9.png)
+![Imgur](https://i.imgur.com/vZvkQf9.png)
