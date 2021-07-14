@@ -21,6 +21,7 @@
 - Line graph features
 - [Pie charts](https://github.com/CentrifugeTech/BlueWave/wiki/Pie-charts)
 - [Node visualization](https://github.com/CentrifugeTech/BlueWave/wiki/Node-Visualization)
+- [Map Visualization](https://github.com/CentrifugeTech/BlueWave/wiki/Map)
 
 **Admin**
 - User management
