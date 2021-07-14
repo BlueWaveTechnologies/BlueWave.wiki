@@ -11,4 +11,4 @@ Welcome to the BlueWave wiki!
 - [Windows](https://github.com/CentrifugeTech/BlueWave/wiki/Neo4J-Windows)
 
 ## Data Sources
-- [COVID Data from JHU](https://github.com/CentrifugeTech/BlueWave/wiki/Data-~-JHU-~-COVID-19)
+- [COVID Data from JHU](Data-~--COVID-Data-from-JHU)
