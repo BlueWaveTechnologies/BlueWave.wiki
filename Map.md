@@ -4,7 +4,7 @@ The following are examples of visualizations created using maps and the associat
 
 ### State Level Query
 The following cypher query will give you state level data for each state about the number of beds available in that state, among other things. The number of beds is what we care about for this example. 
-```MATCH (n:hospital_capacity)
+MATCH (n:hospital_capacity)
 WHERE
     n.collection_week='2021/02/19' and
     EXISTS (n.inpatient_beds_used_7_day_sum) and EXISTS (n.total_beds_7_day_sum)
