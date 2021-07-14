@@ -1,4 +1,4 @@
-# Welcome to the BlueWave wiki!
+Welcome to the BlueWave wiki!
 
 ## Project Requirements
 
