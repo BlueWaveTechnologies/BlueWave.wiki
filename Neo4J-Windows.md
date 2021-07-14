@@ -7,7 +7,7 @@
 If this is the first time you are running the server, you'll need to change the password
 
 ## Change Default Password 
-1. Open Command Prompt and `cd` into the "bin" directory
+1. Open Command Prompt and `cd` into the "bin" directory of your Neo4J server
 2. Type `cypher-shell`
 ```console
 cypher-shell
