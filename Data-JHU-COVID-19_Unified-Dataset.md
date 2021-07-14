@@ -1,8 +1,8 @@
 ## Global COVID Data
 
-Source: https://github.com/CSSEGISandData/COVID-19_Unified-Dataset
-Fields: ID,Date,Cases,Cases_New,Type,Age,Sex,Source
-Unique Keys: 0,1,4,7
+- Source: https://github.com/CSSEGISandData/COVID-19_Unified-Dataset
+- Fields: ID,Date,Cases,Cases_New,Type,Age,Sex,Source
+- Unique Keys: 0,1,4,7
 
 ## Downloading Data
 ```console
