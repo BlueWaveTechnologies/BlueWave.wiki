@@ -12,15 +12,15 @@ git clone
 ## Updating Data
 ```console
 cd /share/data/JHU/COVID-19_Unified-Dataset
-sudo git pull
+git pull
 ```
 
 ## Extract CSV
 ```console
-sudo python3 rds_to_csv.py -f /share/data/JHU/COVID-19_Unified-Dataset/COVID-19.rds
+python3 rds_to_csv.py -f /share/data/JHU/COVID-19_Unified-Dataset/COVID-19.rds
 ```
 
 ## Load CSV
 ```console
-sudo java -jar bluewave-1.0.0.jar -import /share/data/JHU/COVID-19_Unified-Dataset/COVID-19.csv -node covid_cases -keys 0,1,4,7
+java -jar bluewave-1.0.0.jar -import /share/data/JHU/COVID-19_Unified-Dataset/COVID-19.csv -node covid_cases -keys 0,1,4,7
 ```
