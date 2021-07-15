@@ -5,5 +5,5 @@ The US government requires all medical devices that are manufactured or sold in 
 ## Loading Data
 
 ```console
-java -jar bluewave-1.0.0.jar -import /downloads/registrationlisting.json -node registrationlisting -target /results
+java -jar bluewave-1.0.0.jar -import /downloads/registrationlisting.json -nodeType registrationlisting -target /results
 ```
