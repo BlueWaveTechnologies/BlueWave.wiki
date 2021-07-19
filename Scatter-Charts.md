@@ -23,11 +23,11 @@ The query above will return the number of new confirmed COVID-19 cases from the 
 
 Once you have run the query, drag and drop the scatter plot button on the menu bar onto the canvas. The button looks like the following:
 
-![](https://ibb.co/ZgR99cZ)
+![](https://i.imgur.com/XjXiY9i.png)
 
 Now, connect the input data onto the scatter chart by clicking and dragging the connection dot on the right side. Once you have connected successfully, you will be presented with the following screen:
 
-![](https://ibb.co/WxQTkgc) 
+![](https://i.imgur.com/X2h7iCW.png) 
 
 
 Select the x-axis and y-axis from the dropdown on the left side. In this particular example, we will choose 'date' as the x-axis and 'new' as the y-axis. 
