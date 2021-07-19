@@ -4,7 +4,7 @@ The screenshots will show you the type of visualization expected.
 
 First, we will create the input data. This can be done by dragging the input data button onto the canvas.
 
-![](https://ibb.co/7YQbHNv)
+![](https://i.imgur.com/q2DjuTa.png)
 
 The cypher query we will use is the following:
 `MATCH (n:covid_cases)
