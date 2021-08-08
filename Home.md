@@ -13,4 +13,4 @@ Welcome to the BlueWave wiki!
 ## Data Sources
 - [COVID Data from JHU](Data-~--COVID-Data-from-JHU)
 - [Medical Device Manufacturers from FDA](Data-~--Medical-Devices-from-FDA)
-- [Medical Product Purchasing Data from Premier](Data-~--Medical-Product-Purchasing-Data-from-Premier)
+- [Medical Product Purchasing Data from Premier](Data-~-Medical-Product-Purchasing-Data-from-Premier)
