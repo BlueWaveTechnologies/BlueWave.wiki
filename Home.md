@@ -6,6 +6,12 @@ Welcome to the BlueWave wiki!
 - [MVP](MVP-Flow)
 
 
+## Charts
+
+- [Map](Map)
+- [Scatter Chart](Scatter-Charts)
+
+
 ## Neo4J
 - [Ubuntu](Neo4J-Ubuntu)
 - [Windows](Neo4J-Windows)
