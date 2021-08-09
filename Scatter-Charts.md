@@ -7,7 +7,8 @@ First, we will create the input data. This can be done by dragging the input dat
 ![](https://i.imgur.com/q2DjuTa.png)
 
 The cypher query we will use is the following:
-`MATCH (n:covid_cases)
+``` 
+MATCH (n:covid_cases)
 WHERE
        (n.ID STARTS WITH 'US' AND SIZE(n.ID)>4)
        AND n.Source='JHU'
@@ -17,7 +18,8 @@ WHERE
        
 RETURN
     n.Date as date,
-    n.Cases_New as new;`
+    n.Cases_New as new;
+``` 
 
 The query above will return the number of new confirmed COVID-19 cases from the county with the ID "01001" starting from 2021-02-13 to 2021-02-19.
 
