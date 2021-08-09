@@ -1,4 +1,4 @@
-# Creating Visualization using scatter chart
+## Creating Visualization using scatter chart
 The following is an example of a visualization created using scatter charts and the associated cypher queries used to create it.
 The screenshots will show you the type of visualization expected.
 
