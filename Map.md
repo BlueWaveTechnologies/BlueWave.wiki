@@ -60,3 +60,7 @@ This is a simple supply chain for the production of masks. Starting on the left 
 ![mask supply chain map](https://i.imgur.com/7S88HXy.png)
 
 If you follow the drop downs on the left, which shows the new links map mode, you'll end up with this. Which shows connections between countries. Uniquely for countries exporting to the US, we actually map out the most likely ports of Export and Ports of Import. In the case of China-US, that would be Shanghai to the Port of LA. The thickness of the connection line is determined by the linkage quantity shown in the previous picture. The larger the quantity, the bigger the line.
+
+![state level supply chain map](https://i.imgur.com/pnzKQEF.png)
+
+We can also do the same with state level supply chains. Following the same principles as before. Currently we cannot mix the two as they different map modes. Nor is there a county level supply chain map, it will currently not work at all for you if you try that.
