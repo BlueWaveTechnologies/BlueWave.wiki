@@ -21,7 +21,7 @@ order by beds desc;
 
 And here's what it should look like as a visualization.
 
-![state level data visualization](https://i.imgur.com/vZvkQf9.png)
+![state level data visualization](https://i.imgur.com/t9Q5FCl.png)
 
 Notice the dropdown on the left, it helps indicate the correct choices necessary to create this visualization
 
