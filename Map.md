@@ -48,3 +48,15 @@ And here's a visualization using that data.
 
 ![county level data visualization](https://i.imgur.com/Eu9Phnx.png)
 Note because of the data our color scale is showing that most counties in the US are relatively uniform, but there is some extreme outliers, the darker colors in this case.
+
+### Using Supply Chains
+
+A newer feature allows you to use Supply Chains, which are another node in the explorer that you can use to create your data. While currently you have to enter the data into it manually, it can be used to create visualizations that are useful to you. We will not be going into the exact ways to create a Supply Chain, but I will be showing you a couple I've created, with fictionalized data. 
+
+![mask supply chain](https://i.imgur.com/RfGzQDI.png)
+
+This is a simple supply chain for the production of masks. Starting on the left we and going right we see that a Korean manufacturer exports its goods to China, who then exports their goods to both the US and Germany. They could then continue on, but for the purposes of this demonstration this is all it does.
+
+![mask supply chain map](https://i.imgur.com/7S88HXy.png)
+
+If you follow the drop downs on the left, which shows the new links map mode, you'll end up with this. Which shows connections between countries. Uniquely for countries exporting to the US, we actually map out the most likely ports of Export and Ports of Import. In the case of China-US, that would be Shanghai to the Port of LA. The thickness of the connection line is determined by the linkage quantity shown in the previous picture. The larger the quantity, the bigger the line.
