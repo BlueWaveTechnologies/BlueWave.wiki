@@ -46,4 +46,5 @@ RETURN
 
 And here's a visualization using that data.
 
-![county level data visualization](https://i.imgur.com/NG7sKQg.png)
+![county level data visualization](https://i.imgur.com/Eu9Phnx.png)
+Note because of the data our color scale is showing that most counties in the US are relatively uniform, but there is some extreme outliers, the darker colors in this case.
