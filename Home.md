@@ -20,3 +20,4 @@ Welcome to the BlueWave wiki!
 - [COVID Data from JHU](Data-~--COVID-Data-from-JHU)
 - [Medical Device Manufacturers from FDA](Data-~--Medical-Devices-from-FDA)
 - [Medical Product Purchasing Data from Premier](Data-~-Medical-Product-Purchasing-Data-from-Premier)
+- [US Map](Data-~-US-Map)
