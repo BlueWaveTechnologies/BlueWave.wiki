@@ -15,6 +15,7 @@ Welcome to the BlueWave wiki!
 ## Neo4J
 - [Ubuntu](Neo4J-Ubuntu)
 - [Windows](Neo4J-Windows)
+- [Backup and Restore Process](Neo4j-Backup-and-Restore-Process)
 
 ## Data Sources
 - [COVID Data from JHU](Data-~--COVID-Data-from-JHU)
