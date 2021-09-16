@@ -13,7 +13,7 @@ The dumpdestination should be a path to a directory that you want the dump file 
 
 5. To restore, you may either restore the dump file to an existing database or create a new database and load the dump file.
 6. Run the following command to load the dump onto a database:
-.\neo4j-admin.bat load --from=<dumpfiledestination> --database:<dbname> --force<br>
+.\neo4j-admin.bat load --from=<dumpfiledestination> --database=<dbname> --force<br>
 
 The dumpfiledestination refers to the exact path of the dump file you created in step 4.<br>
 The dbname is the name of the db into which you would like to load the data.
