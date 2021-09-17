@@ -2,8 +2,9 @@ Following are the steps to dumping and restoring a Neo4j database.
 
 1. Stop the database that is currently running
 2. Run the following command to dump the contents of your database:
+```console
 neo4j-admin dump --database=dbname --to=dumpdestination<br>
-
+```
 
 The dbname should be the name of your database.<br>
 You can obtain a list of databases and their names within your DBMS by running the command "show databases" in your Neo4j browser.<br>
