@@ -22,3 +22,4 @@ Welcome to the BlueWave wiki!
 - [Medical Device Manufacturers from FDA](Data-~--Medical-Devices-from-FDA)
 - [Medical Product Purchasing Data from Premier](Data-~-Medical-Product-Purchasing-Data-from-Premier)
 - [US Map](Data-~-US-Map)
+- [US Hospitals](Data-~-US-Hospitals)
