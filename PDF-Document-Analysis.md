@@ -21,3 +21,6 @@ Note that the wheel files for Linux may need to be renamed to conform to whateve
 >>> import pip
 >>> pip.pep425tags.get_supported()
 ```
+
+## Source Repository
+https://github.com/Azimuth1/CDRH_analysis/blob/develop/explore/exploreMisc/compare_pdfs/py/compare_pdfs.py
