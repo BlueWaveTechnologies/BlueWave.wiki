@@ -1,4 +1,3 @@
-# PDF Document Analysis
 
 ## Prerequisites
 Install PyMuPDF
