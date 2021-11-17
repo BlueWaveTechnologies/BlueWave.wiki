@@ -17,6 +17,9 @@ Welcome to the BlueWave wiki!
 - [Windows](Neo4J-Windows)
 - [Backup and Restore Process](Neo4j-Backup-and-Restore-Process)
 
+## Scripts
+- [PDF Document Analysis](PDF-Document-Analysis)
+
 ## Data Sources
 - [COVID Data from JHU](Data-~--COVID-Data-from-JHU)
 - [Medical Device Manufacturers from FDA](Data-~--Medical-Devices-from-FDA)
