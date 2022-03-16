@@ -29,4 +29,4 @@ Welcome to the BlueWave wiki!
 - [US Ports of Entry](Data-~-US-Ports-of-Entry)
 
 ## GitHub Actions
-- [How to create a release](How-to-Create-a-Release)
+- [How to Create a Release](How-to-Create-a-Release)
