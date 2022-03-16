@@ -27,3 +27,6 @@ Welcome to the BlueWave wiki!
 - [US Map](Data-~-US-Map)
 - [US Hospitals](Data-~-US-Hospitals)
 - [US Ports of Entry](Data-~-US-Ports-of-Entry)
+
+## GitHub Actions
+- [How to create a release](How-to-create-a-release)
