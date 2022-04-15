@@ -11,9 +11,9 @@ There are 3 document-specific config settings
 1. indexDir: directory where to create the lucene index
 1. uploadEnabled: boolean
 
-## Deleting the index
+## Deleting an index
 
-the process for blowing away the index is:
+The process for deleting the document index is as follows:
 1. stop the server
 1. delete the index directory
 1. run the following
