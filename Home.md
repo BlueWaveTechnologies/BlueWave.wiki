@@ -18,7 +18,7 @@ Welcome to the BlueWave wiki!
 - [Backup and Restore Process](Neo4j-Backup-and-Restore-Process)
 
 ## Modules
-- [PDF Document Analysis](PDF-Document-Analysis)
+- [Document Analysis](Document-Analysis)
 
 ## Data Sources
 - [COVID Data from JHU](Data-~--COVID-Data-from-JHU)
