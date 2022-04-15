@@ -1,3 +1,27 @@
+# Introduction
+
+# Config and Admin
+
+## Config.json
+
+There are 3 document-specific config settings 
+1. uploadDir: directory where to store files
+1. indexDir: directory where to create the lucene index
+1. uploadEnabled: boolean
+
+## Deleting the index
+
+the process for blowing away the index is:
+1. stop the server
+1. delete the index directory
+1. run the following
+
+```console
+java -jar target\bluewave-dev.jar -config ../config.json -delete index
+```
+
+
+# Python Script
 
 ## Prerequisites
 Install PyMuPDF and PyDivSufSort
