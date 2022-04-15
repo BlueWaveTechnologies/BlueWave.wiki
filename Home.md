@@ -17,7 +17,7 @@ Welcome to the BlueWave wiki!
 - [Windows](Neo4J-Windows)
 - [Backup and Restore Process](Neo4j-Backup-and-Restore-Process)
 
-## Scripts
+## Modules
 - [PDF Document Analysis](PDF-Document-Analysis)
 
 ## Data Sources
