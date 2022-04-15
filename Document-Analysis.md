@@ -1,5 +1,7 @@
 # Introduction
 
+The document analysis module is used to detect similarities within the PDF documents. This capability is used by analysis to identify potentially fraudulent documents where data tables, images, and text have been plagiarized. Users perform their analysis via a custom web interface where they can search for documents, run pairwise comparisons, and review suspicious document pairs. Under the hood, the document analysis module uses lucene for document search and a custom python script to perform analysis. 
+
 # Config and Admin
 
 ## Config.json
